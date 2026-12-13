@@ -1,0 +1,6 @@
+{
+  "name": "Touge Legends",
+  "description": "Cel-shaded 3D JDM drift racing and tandem battle browser game inspired by FR Legends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
